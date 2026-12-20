@@ -1,0 +1,7 @@
+Service,Region,P50_ms,P95_ms,P99_ms,Error_Rate_Pct
+auth-api,us-east-1,28,64,112,0.02
+upload-parser,us-east-1,420,1350,2180,0.18
+dense-hnsw-search,us-east-1,19,45,88,0.01
+bm25-gin-search,us-east-1,14,32,61,0.01
+cross-encoder-rerank,us-east-1,165,310,490,0.04
+verification-checker,us-east-1,42,95,148,0.00

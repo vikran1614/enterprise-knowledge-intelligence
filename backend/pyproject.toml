@@ -1,0 +1,24 @@
+[project]
+name = "enterprise-knowledge-intelligence"
+version = "1.0.0"
+description = "A Permission-Aware, Evidence-Verified Retrieval-Augmented Generation Architecture for Organizational Knowledge Management."
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B"]
+ignore = ["E501", "B008"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+filterwarnings = ["ignore::DeprecationWarning"]
+addopts = "-v --tb=short"
+
+[tool.coverage.run]
+source = ["app/core", "app/services"]
+omit = ["app/scripts/*", "*/__init__.py"]

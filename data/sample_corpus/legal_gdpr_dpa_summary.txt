@@ -1,0 +1,10 @@
+# GDPR Data Processing Addendum Summary
+
+## Breach Notification Timeline
+Acme notifies affected enterprise Data Controllers without undue delay and no later than 48 hours after confirming a personal data breach.
+
+## Sub-Processor List
+Authorized sub-processors include Amazon Web Services (infrastructure), Cloudflare (edge TLS/WAF), and Datadog (observability metrics without document payloads).
+
+## Data Subject Requests
+Access, rectification, portability, and erasure requests are fulfilled within 30 calendar days under Articles 15-17 of GDPR.

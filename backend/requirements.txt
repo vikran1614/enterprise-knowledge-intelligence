@@ -1,0 +1,50 @@
+# Web framework & API
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.0
+python-multipart==0.0.20
+email-validator==2.2.0
+httpx==0.28.1
+
+# Database & Vector Store
+sqlalchemy==2.0.36
+alembic==1.14.0
+psycopg[binary]==3.2.3
+pgvector==0.3.6
+redis==5.2.1
+
+# Security & Auth
+bcrypt==4.2.1
+pyjwt==2.10.1
+
+# Document Parsing & OCR
+pymupdf==1.25.1
+pdfplumber==0.11.4
+python-docx==1.1.2
+python-pptx==1.0.2
+pandas==2.2.3
+openpyxl==3.1.5
+pytesseract==0.3.13
+pillow==11.0.0
+reportlab==4.2.5
+
+# Retrieval, Embeddings & Reranking
+sentence-transformers==3.3.1
+rank-bm25==0.2.2
+numpy==1.26.4
+
+# Optional LLM / Embedding SDKs (lightweight HTTP clients already work via httpx)
+google-genai==1.2.0
+openai==1.59.3
+anthropic==0.42.0
+
+# Evaluation, Charts & Export
+matplotlib==3.10.0
+scikit-learn==1.6.1
+
+# Testing & Linting
+pytest==8.3.4
+pytest-cov==6.0.0
+pytest-asyncio==0.25.2
+ruff==0.8.4

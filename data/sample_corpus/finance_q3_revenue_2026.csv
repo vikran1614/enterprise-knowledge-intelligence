@@ -1,0 +1,9 @@
+Quarter,Region,Segment,Revenue_USD,Gross_Margin_Pct,Operating_Expense_USD,Net_ARR_Growth_Pct
+Q1-2026,North America,Enterprise,9400000,79.2,5100000,24.1
+Q1-2026,EMEA,Enterprise,4100000,76.8,2400000,21.5
+Q2-2026,North America,Enterprise,10250000,80.1,5300000,26.4
+Q2-2026,EMEA,Enterprise,4550000,77.4,2520000,23.8
+Q3-2026,North America,Enterprise,11400000,81.3,5450000,28.9
+Q3-2026,EMEA,Enterprise,5050000,78.1,2600000,25.0
+Q3-2026,APAC,Mid-Market,2950000,75.6,1700000,31.2
+Q3-2026,North America,Mid-Market,3200000,77.9,1850000,19.7

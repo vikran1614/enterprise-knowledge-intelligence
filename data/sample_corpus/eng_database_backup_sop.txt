@@ -1,0 +1,7 @@
+# Database Backup and Disaster Recovery SOP
+
+## Automated Snapshots
+PostgreSQL 16 performs continuous WAL archiving with point-in-time recovery (PITR) retention of 30 days. Daily full encrypted snapshots are replicated cross-region to us-west-2.
+
+## Recovery Objectives
+Recovery Point Objective (RPO) is 5 minutes. Recovery Time Objective (RTO) is 30 minutes. Disaster recovery drills execute semi-annually.

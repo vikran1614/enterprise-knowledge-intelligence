@@ -1,0 +1,7 @@
+# New Hire Onboarding Checklist
+
+## Day 1 Setup
+Collect corporate laptop and YubiKey hardware token from IT Helpdesk. Complete Okta SSO MFA enrollment and sign the Acceptable Use Policy within 24 hours.
+
+## First 30 Days
+Complete mandatory Security Awareness Training, Phishing Simulation module, and Code of Conduct attestation. Schedule 1:1 onboarding sessions with buddy and department manager.

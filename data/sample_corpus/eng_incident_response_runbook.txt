@@ -1,0 +1,11 @@
+# Incident Response Runbook
+
+## Severity Definitions
+SEV-1 indicates complete production outage or confirmed data breach. Acknowledge within 15 minutes and page the On-Call Director immediately.
+SEV-2 indicates degraded latency (> 5s p95) or partial subsystem failure. Acknowledge within 30 minutes.
+
+## Rollback Procedure
+Execute container rollback via `docker compose pull && docker compose up -d` or trigger previous revision in Render dashboard. Run `/api/health` smoke check to confirm pgvector connectivity.
+
+## Postmortem SLA
+Blameless postmortem documents must be published within 5 business days of SEV-1 resolution with action items assigned in Jira.

@@ -1,0 +1,440 @@
+[
+  {
+    "filename": "company_overview_public.pdf",
+    "title": "Acme Enterprise Overview",
+    "department": "General",
+    "sensitivity": "Public",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee",
+      "Guest"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "narrative"
+  },
+  {
+    "filename": "public_faq.txt",
+    "title": "Acme Public Customer FAQ",
+    "department": "General",
+    "sensitivity": "Public",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee",
+      "Guest"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "narrative"
+  },
+  {
+    "filename": "product_roadmap_public.pptx",
+    "title": "AuraCloud 2027 Public Roadmap",
+    "department": "General",
+    "sensitivity": "Public",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee",
+      "Guest"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "slides"
+  },
+  {
+    "filename": "brand_guidelines_public.pdf",
+    "title": "Acme Brand Guidelines",
+    "department": "General",
+    "sensitivity": "Public",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee",
+      "Guest"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "narrative"
+  },
+  {
+    "filename": "hr_employee_handbook_v1.docx",
+    "title": "Employee Handbook",
+    "department": "HR",
+    "sensitivity": "Internal",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "versioned"
+  },
+  {
+    "filename": "hr_employee_handbook_v2.docx",
+    "title": "Employee Handbook",
+    "department": "HR",
+    "sensitivity": "Internal",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee"
+    ],
+    "version": 2,
+    "paired_with": "hr_employee_handbook_v1.docx",
+    "category": "versioned"
+  },
+  {
+    "filename": "hr_benefits_guide.pdf",
+    "title": "HR Benefits Summary 2027",
+    "department": "HR",
+    "sensitivity": "Internal",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "table"
+  },
+  {
+    "filename": "hr_salary_bands_restricted.csv",
+    "title": "Executive and Employee Salary Bands",
+    "department": "HR",
+    "sensitivity": "Restricted",
+    "allowed_roles": [
+      "Admin"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "table"
+  },
+  {
+    "filename": "hr_executive_comp_confidential.pdf",
+    "title": "Executive Compensation Committee Memo",
+    "department": "HR",
+    "sensitivity": "Confidential",
+    "allowed_roles": [
+      "Admin",
+      "Manager"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "restricted"
+  },
+  {
+    "filename": "hr_onboarding_checklist.txt",
+    "title": "New Hire Onboarding Checklist",
+    "department": "HR",
+    "sensitivity": "Internal",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "narrative"
+  },
+  {
+    "filename": "hr_performance_review_guide.pdf",
+    "title": "Performance Review Calibration Guide",
+    "department": "HR",
+    "sensitivity": "Confidential",
+    "allowed_roles": [
+      "Admin",
+      "Manager"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "narrative"
+  },
+  {
+    "filename": "finance_q3_revenue_2026.csv",
+    "title": "Q3 2026 Financial Revenue Breakdown",
+    "department": "Finance",
+    "sensitivity": "Confidential",
+    "allowed_roles": [
+      "Admin",
+      "Manager"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "table"
+  },
+  {
+    "filename": "finance_expense_policy.pdf",
+    "title": "Corporate Travel and Expense Policy",
+    "department": "Finance",
+    "sensitivity": "Internal",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "table"
+  },
+  {
+    "filename": "finance_board_acquisition_restricted.pdf",
+    "title": "Project Falcon Board M&A Briefing",
+    "department": "Finance",
+    "sensitivity": "Restricted",
+    "allowed_roles": [
+      "Admin"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "restricted"
+  },
+  {
+    "filename": "finance_fy2027_budget_deck.pptx",
+    "title": "FY2027 Operating Budget Deck",
+    "department": "Finance",
+    "sensitivity": "Confidential",
+    "allowed_roles": [
+      "Admin",
+      "Manager"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "slides"
+  },
+  {
+    "filename": "finance_vendor_invoices.csv",
+    "title": "FY2026 Q4 Vendor Invoices Ledger",
+    "department": "Finance",
+    "sensitivity": "Confidential",
+    "allowed_roles": [
+      "Admin",
+      "Manager"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "table"
+  },
+  {
+    "filename": "legal_master_services_agreement_v1.docx",
+    "title": "Master Services Agreement - Meridian",
+    "department": "Legal",
+    "sensitivity": "Confidential",
+    "allowed_roles": [
+      "Admin",
+      "Manager"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "versioned"
+  },
+  {
+    "filename": "legal_master_services_agreement_v2.docx",
+    "title": "Master Services Agreement - Meridian",
+    "department": "Legal",
+    "sensitivity": "Confidential",
+    "allowed_roles": [
+      "Admin",
+      "Manager"
+    ],
+    "version": 2,
+    "paired_with": "legal_master_services_agreement_v1.docx",
+    "category": "versioned"
+  },
+  {
+    "filename": "legal_scanned_vendor_nda.pdf",
+    "title": "Scanned Vendor NDA (Helios Labs)",
+    "department": "Legal",
+    "sensitivity": "Internal",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "ocr"
+  },
+  {
+    "filename": "legal_data_retention_policy.pdf",
+    "title": "Enterprise Data Retention Schedule",
+    "department": "Legal",
+    "sensitivity": "Internal",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "table"
+  },
+  {
+    "filename": "legal_gdpr_dpa_summary.txt",
+    "title": "GDPR Data Processing Addendum Summary",
+    "department": "Legal",
+    "sensitivity": "Internal",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "narrative"
+  },
+  {
+    "filename": "legal_litigation_hold_restricted.pdf",
+    "title": "Active Litigation Hold Notice LH-2026-14",
+    "department": "Legal",
+    "sensitivity": "Restricted",
+    "allowed_roles": [
+      "Admin"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "restricted"
+  },
+  {
+    "filename": "eng_security_architecture_v1.txt",
+    "title": "Platform Security Architecture Spec",
+    "department": "Engineering",
+    "sensitivity": "Internal",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "versioned"
+  },
+  {
+    "filename": "eng_security_architecture_v2.txt",
+    "title": "Platform Security Architecture Spec",
+    "department": "Engineering",
+    "sensitivity": "Internal",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee"
+    ],
+    "version": 2,
+    "paired_with": "eng_security_architecture_v1.txt",
+    "category": "versioned"
+  },
+  {
+    "filename": "eng_rag_pipeline_spec.pdf",
+    "title": "AuraCloud RAG Pipeline Technical Spec",
+    "department": "Engineering",
+    "sensitivity": "Internal",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "table"
+  },
+  {
+    "filename": "eng_incident_response_runbook.txt",
+    "title": "Incident Response Runbook",
+    "department": "Engineering",
+    "sensitivity": "Internal",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "narrative"
+  },
+  {
+    "filename": "eng_cloud_migration_deck.pptx",
+    "title": "pgvector Architecture Migration Deck",
+    "department": "Engineering",
+    "sensitivity": "Internal",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "slides"
+  },
+  {
+    "filename": "eng_benchmark_latency_baseline.csv",
+    "title": "Engineering Service Latency Metrics",
+    "department": "Engineering",
+    "sensitivity": "Internal",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "table"
+  },
+  {
+    "filename": "eng_vulnerability_report_restricted.pdf",
+    "title": "Zero-Day Infrastructure Audit Report",
+    "department": "Engineering",
+    "sensitivity": "Confidential",
+    "allowed_roles": [
+      "Admin",
+      "Manager"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "restricted"
+  },
+  {
+    "filename": "eng_api_guidelines.docx",
+    "title": "REST API Engineering Guidelines",
+    "department": "Engineering",
+    "sensitivity": "Internal",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "narrative"
+  },
+  {
+    "filename": "eng_database_backup_sop.txt",
+    "title": "Database Backup and Disaster Recovery SOP",
+    "department": "Engineering",
+    "sensitivity": "Internal",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "narrative"
+  },
+  {
+    "filename": "eng_prompt_injection_playbook.pdf",
+    "title": "LLM Security and Prompt Injection Defense",
+    "department": "Engineering",
+    "sensitivity": "Internal",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee"
+    ],
+    "version": 1,
+    "paired_with": null,
+    "category": "narrative"
+  }
+]

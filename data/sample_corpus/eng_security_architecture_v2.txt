@@ -1,0 +1,16 @@
+# Platform Security Architecture Specification
+
+## Authentication
+All API endpoints require HS256 JWT access tokens valid for 60 minutes with refresh rotation every 7 days and optional OIDC SSO. Passwords are hashed using bcrypt with cost factor 12.
+
+## Pre-Retrieval RBAC
+Vector similarity queries and PostgreSQL tsvector BM25 queries BOTH enforce role, department, and sensitivity predicates inside the SQL WHERE clause prior to HNSW/GIN scoring and cross-encoder reranking.
+
+## Encryption Standards
+Data in transit strictly requires TLS 1.3. Data at rest uses AES-256-GCM envelope encryption with quarterly KMS key rotation.
+
+## Prompt Injection Defense
+User queries are inspected against escalation heuristics and all retrieved chunks are isolated inside XML <evidence> data delimiters treated strictly as untrusted data.
+
+## Rate Limiting
+Default API rate limit is 120 requests per minute per client IP with burst throttling.

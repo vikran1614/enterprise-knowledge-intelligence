@@ -1,0 +1,6 @@
+Invoice_ID,Vendor,Department,Amount_USD,Due_Date,Status
+INV-2026-401,AWS Cloud Services,Engineering,184500.00,2026-12-30,Approved
+INV-2026-402,Snowflake Computing,Engineering,62300.00,2027-01-05,Pending
+INV-2026-403,Baker & Ellis LLP,Legal,41800.00,2027-01-12,Approved
+INV-2026-404,MindWell Partners,HR,28500.00,2027-01-15,Approved
+INV-2026-405,Datadog Observability,Engineering,34900.00,2027-01-20,Pending

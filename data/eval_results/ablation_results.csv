@@ -1,0 +1,6 @@
+config_name,retrieval_mode,rbac_enabled,verification_enabled,total_queries,authorized_queries,blocked_queries,precision_at_k,recall_at_k,mrr,answer_faithfulness,citation_accuracy,unauthorized_block_rate,leak_count,answer_completeness,latency_p50_ms,latency_p95_ms
+baseline_dense_no_rbac,dense_only,False,False,106,82,24,0.2642,0.9878,0.9063,0.927,0.8216,0.0,24,0.9351,175.64,710.84
+bm25_only,bm25_only,True,False,106,82,24,0.3939,1.0,0.9461,0.936,0.8049,1.0,0,0.938,24.32,54.8
+hybrid_rrf,hybrid,True,False,106,82,24,0.3069,1.0,0.9593,0.9256,0.8059,1.0,0,0.9299,200.88,751.75
+hybrid_rerank,hybrid_rerank,True,False,106,82,24,0.3069,1.0,0.9878,0.9065,0.8267,1.0,0,0.9408,10213.02,17761.9
+full_proposed_system,hybrid_rerank,True,True,106,82,24,0.3069,1.0,0.9878,0.9065,0.8283,1.0,0,0.9408,10794.35,18468.63

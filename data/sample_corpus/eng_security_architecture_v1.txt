@@ -1,0 +1,13 @@
+# Platform Security Architecture Specification
+
+## Authentication
+All API endpoints require HS256 JWT access tokens valid for 60 minutes with refresh rotation every 7 days. Passwords are hashed using bcrypt with cost factor 10.
+
+## Pre-Retrieval RBAC
+Vector similarity queries enforce role and department predicates inside the SQL WHERE clause prior to cosine distance ranking.
+
+## Encryption Standards
+Data in transit uses TLS 1.2+. Data at rest uses AES-256 disk encryption.
+
+## Rate Limiting
+Default API rate limit is 60 requests per minute per client IP.

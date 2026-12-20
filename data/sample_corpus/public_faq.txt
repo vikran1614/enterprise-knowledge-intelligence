@@ -1,0 +1,13 @@
+# Acme Public Customer FAQ
+
+## Support Hours
+Standard customer support operates Monday through Friday from 08:00 to 20:00 UTC. Enterprise Platinum customers receive 24/7/365 incident response with a 15-minute initial SLA.
+
+## Data Residency
+Customers may select US-East (Virginia), EU-Central (Frankfurt), or AP-South (Mumbai) for primary document storage and vector index hosting.
+
+## Security Certifications
+Acme maintains active SOC 2 Type II, ISO/IEC 27001:2022, and GDPR compliance certifications audited annually by independent assessors.
+
+## Pricing Tiers
+Starter supports up to 25 users at $499/month. Growth supports 150 users at $1,899/month. Enterprise plans include custom SSO, RBAC policies, and dedicated VPC hosting.

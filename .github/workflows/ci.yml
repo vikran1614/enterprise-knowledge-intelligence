@@ -1,0 +1,85 @@
+name: CI Pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  backend-lint-and-test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: eki_user
+          POSTGRES_PASSWORD: eki_password
+          POSTGRES_DB: eki_db
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    defaults:
+      run:
+        working-directory: backend
+
+    env:
+      DATABASE_URL: postgresql+psycopg://eki_user:eki_password@localhost:5432/eki_db
+      EMBEDDING_PROVIDER: hash
+      RERANKER_ENABLED: "false"
+      LLM_PROVIDER: extractive
+      JWT_SECRET_KEY: ci-test-secret-key-at-least-32-chars-long
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install system deps (Tesseract OCR)
+        run: sudo apt-get update && sudo apt-get install -y tesseract-ocr poppler-utils libpq-dev
+
+      - name: Install Python dependencies
+        run: |
+          pip install --upgrade pip
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+
+      - name: Ruff lint check
+        run: ruff check app tests
+
+      - name: Run Alembic migrations
+        run: alembic upgrade head
+
+      - name: Run pytest with coverage
+        run: pytest --cov=app/core --cov=app/services --cov-report=term-missing --cov-fail-under=80
+
+  frontend-build-and-test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install dependencies
+        run: npm install --legacy-peer-deps
+
+      - name: TypeScript typecheck & Vite build
+        run: npm run build
+
+      - name: Run Vitest unit tests
+        run: npm test
