@@ -6,6 +6,8 @@ from typing import Literal
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
+BASE_DIR = Path(__file__).resolve().parent.parent
+
 
 class Settings(BaseSettings):
     """Centralized typed settings via Pydantic v2 Settings."""
@@ -32,10 +34,10 @@ class Settings(BaseSettings):
     REDIS_URL: str = "redis://redis:6379/0"
 
     # Storage & Data Paths
-    UPLOAD_DIR: str = "/app/uploads"
-    SAMPLE_CORPUS_DIR: str = "/app/data/sample_corpus"
-    BENCHMARK_PATH: str = "/app/data/benchmark.json"
-    EVAL_RESULTS_DIR: str = "/app/data/eval_results"
+    UPLOAD_DIR: str = str(BASE_DIR / "uploads")
+    SAMPLE_CORPUS_DIR: str = str(BASE_DIR / "data" / "sample_corpus")
+    BENCHMARK_PATH: str = str(BASE_DIR / "data" / "benchmark.json")
+    EVAL_RESULTS_DIR: str = str(BASE_DIR / "data" / "eval_results")
     MAX_UPLOAD_SIZE_MB: int = 25
     DEMO_SEED_PASSWORD: str = "DemoPass123!"
 

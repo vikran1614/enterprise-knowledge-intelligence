@@ -30,6 +30,8 @@ jobs:
 
     env:
       DATABASE_URL: postgresql+psycopg://eki_user:eki_password@localhost:5432/eki_db
+      UPLOAD_DIR: /tmp/eki-uploads
+      EVAL_RESULTS_DIR: /tmp/eki-eval-results
       EMBEDDING_PROVIDER: hash
       RERANKER_ENABLED: "false"
       LLM_PROVIDER: extractive

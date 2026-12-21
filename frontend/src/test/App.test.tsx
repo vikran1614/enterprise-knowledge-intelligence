@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { render } from "@testing-library/react";
+import { render, fireEvent } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { AuthProvider } from "../lib/auth";
 import { LoginPage } from "../pages/LoginPage";
@@ -28,7 +28,7 @@ describe("UI Components & Login Flow", () => {
       </MemoryRouter>
     );
     expect(getByText("Enterprise Knowledge Intelligence")).toBeInTheDocument();
-    getByText("Guest").click();
+    fireEvent.click(getByText("Guest"));
     expect(getByDisplayValue("guest@demo.com")).toBeInTheDocument();
   });
 });
